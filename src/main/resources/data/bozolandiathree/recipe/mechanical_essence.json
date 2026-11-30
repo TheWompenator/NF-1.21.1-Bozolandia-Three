@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "bozolandiathree:mulch"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    "CMC",
+    "CAC",
+    "CMC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bozolandiathree:mechanical_essence"
+  }
+}

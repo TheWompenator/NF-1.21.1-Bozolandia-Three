@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "bozolandiathree:mulch"
+    },
+    "E": {
+      "item": "bozolandiathree:mechanical_essence"
+    },
+    "F": {
+      "item": "bozolandiathree:alpha_frame"
+    }
+  },
+  "pattern": [
+    "MF",
+    "ME"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bozolandiathree:mechanical_frame"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "A": {
+      "item": "minecraft:andesite"
+    },
+    "G": {
+      "item": "minecraft:granite"
+    },
+    "D": {
+      "item": "minecraft:diorite"
+    },
+    "M":{
+      "item": "bozolandiathree:mulch"
+    }
+  },
+  "pattern": [
+    "AMA",
+    "GIG",
+    "DMD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bozolandiathree:natural_essence"
+  }
+}

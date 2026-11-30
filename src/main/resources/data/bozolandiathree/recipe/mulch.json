@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "tag": "minecraft:leaves"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "LSL",
+    "LLL",
+    "LSL"
+  ],
+  "result": {
+    "count": 7,
+    "id": "bozolandiathree:mulch"
+  }
+}
