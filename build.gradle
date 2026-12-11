@@ -118,7 +118,7 @@ configurations {
 repositories {
     maven { url = "https://maven.createmod.net" } // Create, Ponder, Flywheel
     maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
-    maven {url = "https://maven.blamejared.com" } // Ars Nouveau
+//    maven {url = "https://maven.blamejared.com" } // Ars Nouveau
     maven {url = "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/"} // GeckoLib
     maven {url = "https://cursemaven.com"} // CurseForge dependencies (Jade, Infiniverse)
     maven {url = "https://maven.theillusivec4.top/"} // Curios
@@ -132,7 +132,7 @@ dependencies {
     compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
     runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
-    implementation("com.hollingsworth.ars_nouveau:ars_nouveau-1.21.1:5.13.5.1439")
+//    implementation("com.hollingsworth.ars_nouveau:ars_nouveau-1.21.1:5.13.5.1439")
     implementation("maven.modrinth:gu7yAYhd:1ewzHZYg")
 }
 
