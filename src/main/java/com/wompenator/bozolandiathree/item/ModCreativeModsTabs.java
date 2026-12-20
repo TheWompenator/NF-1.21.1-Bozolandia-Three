@@ -1,6 +1,7 @@
 package com.wompenator.bozolandiathree.item;
 
 import com.wompenator.bozolandiathree.BozolandiaThree;
+import com.wompenator.bozolandiathree.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -17,6 +18,9 @@ public class ModCreativeModsTabs {
             .icon(() -> new ItemStack(ModItems.ALPHA_FRAME.get()))
             .title(Component.translatable("creativetab.bozolandiathree.bozolandia_items_tab"))
             .displayItems((itemDisplayParameters, output) -> {
+                output.accept(ModBlocks.ESSENCE_PROJECTOR);
+                output.accept(ModBlocks.NATURAL_PROJECTOR);
+
                 output.accept(ModItems.ALPHA_FRAME);
                 output.accept(ModItems.MECHANICAL_FRAME);
                 output.accept(ModItems.DIGITAL_FRAME);
@@ -29,6 +33,8 @@ public class ModCreativeModsTabs {
                 output.accept(ModItems.NATURAL_ESSENCE);
 
                 output.accept(ModItems.MULCH);
+
+                output.accept(ModItems.SIGIL_PUNCH);
             })
             .build());
 

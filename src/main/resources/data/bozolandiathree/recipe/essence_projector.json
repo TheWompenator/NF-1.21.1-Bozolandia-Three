@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "I": {
+      "item": "minecraft:iron_nugget"
+    },
+    "M": {
+      "item": "bozolandiathree:mulch"
+    },
+    "D": {
+      "item": "minecraft:diorite"
+    }
+  },
+  "pattern": [
+    "IMI",
+    "IDI",
+    "LLL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bozolandiathree:essence_projector"
+  }
+}

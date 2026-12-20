@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:granite"
+    },
+    "A": {
+      "item": "minecraft:andesite"
+    }
+  },
+  "pattern": [
+    " G ",
+    " G ",
+    "AAA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bozolandiathree:sigil_punch"
+  }
+}

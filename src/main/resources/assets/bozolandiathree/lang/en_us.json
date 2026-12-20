@@ -12,5 +12,10 @@
 
   "item.bozolandiathree.mulch": "Mulch",
 
+  "item.bozolandiathree.sigil_punch": "Sigil Punch",
+
+  "block.bozolandiathree.essence_projector": "Essence Projector",
+  "block.bozolandiathree.natural_projector": "Natural Projector",
+
   "creativetab.bozolandiathree.bozolandia_items_tab": "Bozolandia Items"
 }
