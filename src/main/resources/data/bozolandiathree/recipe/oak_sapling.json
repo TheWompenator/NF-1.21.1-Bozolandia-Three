@@ -1,0 +1,9 @@
+{
+  "type": "bozolandiathree:natural_projector",
+  "ingredient": {
+    "item": "dynamictrees:oak_seed"
+  },
+  "result": {
+    "id": "minecraft:oak_sapling"
+  }
+}

@@ -20,6 +20,9 @@ public class ModCreativeModsTabs {
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModBlocks.ESSENCE_PROJECTOR);
                 output.accept(ModBlocks.NATURAL_PROJECTOR);
+                output.accept(ModBlocks.DIGITAL_PROJECTOR);
+                output.accept(ModBlocks.MECHANICAL_PROJECTOR);
+                output.accept(ModBlocks.MAGICAL_PROJECTOR);
 
                 output.accept(ModItems.ALPHA_FRAME);
                 output.accept(ModItems.MECHANICAL_FRAME);

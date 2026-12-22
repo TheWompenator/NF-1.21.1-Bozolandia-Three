@@ -16,6 +16,9 @@
 
   "block.bozolandiathree.essence_projector": "Essence Projector",
   "block.bozolandiathree.natural_projector": "Natural Projector",
+  "block.bozolandiathree.digital_projector": "Digital Projector",
+  "block.bozolandiathree.magical_projector": "Magical Projector",
+  "block.bozolandiathree.mechanical_projector": "Mechanical Projector",
 
   "creativetab.bozolandiathree.bozolandia_items_tab": "Bozolandia Items"
 }

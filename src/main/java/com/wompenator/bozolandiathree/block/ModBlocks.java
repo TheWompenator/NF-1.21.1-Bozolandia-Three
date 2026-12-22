@@ -1,8 +1,7 @@
 package com.wompenator.bozolandiathree.block;
 
 import com.wompenator.bozolandiathree.BozolandiaThree;
-import com.wompenator.bozolandiathree.block.custom.EssenceProjectorBlock;
-import com.wompenator.bozolandiathree.block.custom.NaturalProjectorBlock;
+import com.wompenator.bozolandiathree.block.custom.*;
 import com.wompenator.bozolandiathree.block.entity.NaturalProjectorBlockEntity;
 import com.wompenator.bozolandiathree.item.ModItems;
 import com.wompenator.bozolandiathree.item.custom.NaturalEssenceItem;
@@ -27,6 +26,21 @@ public class ModBlocks {
             .noOcclusion()
     ));
     public static final DeferredBlock<Block> NATURAL_PROJECTOR = registerBlock("natural_projector", () -> new NaturalProjectorBlock(BlockBehaviour.Properties.of()
+            .strength(2f)
+            .sound(SoundType.FROGLIGHT)
+            .noOcclusion()
+    ));
+    public static final DeferredBlock<Block> DIGITAL_PROJECTOR = registerBlock("digital_projector", () -> new DigitalProjectorBlock(BlockBehaviour.Properties.of()
+            .strength(2f)
+            .sound(SoundType.FROGLIGHT)
+            .noOcclusion()
+    ));
+    public static final DeferredBlock<Block> MECHANICAL_PROJECTOR = registerBlock("mechanical_projector", () -> new MechanicalProjectorBlock(BlockBehaviour.Properties.of()
+            .strength(2f)
+            .sound(SoundType.FROGLIGHT)
+            .noOcclusion()
+    ));
+    public static final DeferredBlock<Block> MAGICAL_PROJECTOR = registerBlock("magical_projector", () -> new MagicalProjectorBlock(BlockBehaviour.Properties.of()
             .strength(2f)
             .sound(SoundType.FROGLIGHT)
             .noOcclusion()

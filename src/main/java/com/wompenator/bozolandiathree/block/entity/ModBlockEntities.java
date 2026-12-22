@@ -21,6 +21,18 @@ public class ModBlockEntities {
             NaturalProjectorBlockEntity::new,
             ModBlocks.NATURAL_PROJECTOR.get()
     ).build(null));
+    public static final Supplier<BlockEntityType<DigitalProjectorBlockEntity>> DIGITAL_PROJECTOR_BE = BLOCK_ENTITIES.register("digital_projector_be", () -> BlockEntityType.Builder.of(
+            DigitalProjectorBlockEntity::new,
+            ModBlocks.DIGITAL_PROJECTOR.get()
+    ).build(null));
+    public static final Supplier<BlockEntityType<MechanicalProjectorBlockEntity>> MECHANICAL_PROJECTOR_BE = BLOCK_ENTITIES.register("mechanical_projector_be", () -> BlockEntityType.Builder.of(
+            MechanicalProjectorBlockEntity::new,
+            ModBlocks.MECHANICAL_PROJECTOR.get()
+    ).build(null));
+    public static final Supplier<BlockEntityType<MagicalProjectorBlockEntity>> MAGICAL_PROJECTOR_BE = BLOCK_ENTITIES.register("magical_projector_be", () -> BlockEntityType.Builder.of(
+            MagicalProjectorBlockEntity::new,
+            ModBlocks.MAGICAL_PROJECTOR.get()
+    ).build(null));
 
     public static void register(IEventBus eventBus){
         BLOCK_ENTITIES.register(eventBus);

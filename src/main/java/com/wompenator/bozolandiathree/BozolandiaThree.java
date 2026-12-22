@@ -3,8 +3,7 @@ package com.wompenator.bozolandiathree;
 import com.wompenator.bozolandiathree.block.ModBlocks;
 import com.wompenator.bozolandiathree.block.entity.EssenceProjectorBlockEntity;
 import com.wompenator.bozolandiathree.block.entity.ModBlockEntities;
-import com.wompenator.bozolandiathree.block.entity.renderer.EssenceProjectorBlockEntityRenderer;
-import com.wompenator.bozolandiathree.block.entity.renderer.NaturalProjectorBlockEntityRenderer;
+import com.wompenator.bozolandiathree.block.entity.renderer.*;
 import com.wompenator.bozolandiathree.item.ModCreativeModsTabs;
 import com.wompenator.bozolandiathree.item.ModItems;
 import com.wompenator.bozolandiathree.recipe.ModRecipes;
@@ -87,6 +86,9 @@ public class BozolandiaThree {
         public static void registerBER(EntityRenderersEvent.RegisterRenderers event) {
             event.registerBlockEntityRenderer(ModBlockEntities.ESSENCE_PROJECTOR_BE.get(), EssenceProjectorBlockEntityRenderer::new);
             event.registerBlockEntityRenderer(ModBlockEntities.NATURAL_PROJECTOR_BE.get(), NaturalProjectorBlockEntityRenderer::new);
+            event.registerBlockEntityRenderer(ModBlockEntities.DIGITAL_PROJECTOR_BE.get(), DigitalProjectorBlockEntityRenderer::new);
+            event.registerBlockEntityRenderer(ModBlockEntities.MECHANICAL_PROJECTOR_BE.get(), MechanicalProjectorBlockEntityRenderer::new);
+            event.registerBlockEntityRenderer(ModBlockEntities.MAGICAL_PROJECTOR_BE.get(), MagicalProjectorBlockEntityRenderer::new);
         }
     }
 }

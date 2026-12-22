@@ -1,23 +1,9 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "M": {
-      "item": "bozolandiathree:mulch"
-    },
-    "E": {
-      "item": "bozolandiathree:digital_essence"
-    },
-    "F": {
-      "item": "bozolandiathree:alpha_frame"
-    }
+  "type": "bozolandiathree:digital_projector",
+  "ingredient": {
+    "item": "bozolandiathree:alpha_frame"
   },
-  "pattern": [
-    "MF",
-    "ME"
-  ],
   "result": {
-    "count": 1,
     "id": "bozolandiathree:digital_frame"
   }
 }

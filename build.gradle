@@ -124,6 +124,7 @@ repositories {
     maven {url = "https://maven.theillusivec4.top/"} // Curios
     maven {url = "https://maven.minecraftforge.net"} // TerraBlender
     maven {url = "https://api.modrinth.com/maven"} // CC:Tweaked
+    maven {url = "https://harleyoconnor.com/maven"}
 }
 
 dependencies {
@@ -134,6 +135,8 @@ dependencies {
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
 //    implementation("com.hollingsworth.ars_nouveau:ars_nouveau-1.21.1:5.13.5.1439")
     implementation("maven.modrinth:gu7yAYhd:1ewzHZYg")
+    implementation "com.dtteam.dynamictrees:dynamictrees-neoforge-1.21.1:1.7.2"
+
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

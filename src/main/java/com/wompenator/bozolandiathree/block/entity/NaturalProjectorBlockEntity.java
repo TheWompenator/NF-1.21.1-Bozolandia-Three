@@ -70,7 +70,8 @@ public class NaturalProjectorBlockEntity extends BlockEntity {
 
     public ItemStack craftItem() {
         Optional<RecipeHolder<NaturalProjectorRecipe>> recipe = getCurrentRecipe();
-        return recipe.get().value().output();
+
+        return recipe.get().value().output().copy();
     }
 
     public boolean hasRecipe(){
