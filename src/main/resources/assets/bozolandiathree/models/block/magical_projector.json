@@ -5,7 +5,7 @@
 		"0": "bozolandiathree:block/essence_projector_post",
 		"2": "bozolandiathree:block/essence_projector_base",
 		"3": "bozolandiathree:block/magical_projector",
-		"4": "bozolandiathree:block/natural_projector_plate",
+		"4": "bozolandiathree:block/magical_projector_plate",
 		"particle": "bozolandiathree:block/essence_projector_post"
 	},
 	"elements": [

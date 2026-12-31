@@ -113,6 +113,10 @@ neoForge {
 // "optional", meaning it will not be pulled by dependents of this mod.
 configurations {
     runtimeClasspath.extendsFrom localRuntime
+    localRuntime {
+        canBeConsumed = false
+        canBeResolved = false
+    }
 }
 
 repositories {
@@ -125,6 +129,7 @@ repositories {
     maven {url = "https://maven.minecraftforge.net"} // TerraBlender
     maven {url = "https://api.modrinth.com/maven"} // CC:Tweaked
     maven {url = "https://harleyoconnor.com/maven"}
+    maven { url = "https://maven.blamejared.com/" }
 }
 
 dependencies {
@@ -136,6 +141,11 @@ dependencies {
 //    implementation("com.hollingsworth.ars_nouveau:ars_nouveau-1.21.1:5.13.5.1439")
     implementation("maven.modrinth:gu7yAYhd:1ewzHZYg")
     implementation "com.dtteam.dynamictrees:dynamictrees-neoforge-1.21.1:1.7.2"
+    // Compile against the JEI API without adding it as a runtime dependency.
+    compileOnly("mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}")
+
+    // Load the full JEI mod for development testing on NeoForge.
+    localRuntime("mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}")
 
 }
 
